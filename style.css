@@ -1,0 +1,168 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+body {
+    background-color: #0D1B2A;
+    text-align: center;
+}
+
+header {
+    height: 15vmin;
+    color: #00E5FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* flex-wrap:wrap ; */
+    font-size: 10vmin;
+    font-family: orbitron, sans-serif;
+    font-weight: bold;
+}
+
+.container {
+    height: 72vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    /* width: 80vh; */
+    width: 58vmin;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.7vmin;
+
+}
+
+.boxes {
+    height: 18vmin;
+    width: 18vmin;
+    background-color: #1B263B;
+    border:none;
+    border-radius:1rem;
+    font-size:11vmin;
+    font-weight:500;
+    box-shadow: 0 0 14px rgba(0, 229, 255, 0.6), 0 0 24px rgba(0, 229, 255, 0.4);
+    cursor: pointer;
+
+}
+
+.boxes:hover{
+    background-color: #1B263B; /* Keep slate blue gray base */
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.7), 0 0 24px rgba(0, 229, 255, 0.5);
+    transform: scale(1.05); /* Slight zoom for interactivity */
+    transition: all 0.2s ease;
+}
+
+.boxes2 {
+    color:#FF2E63;
+}
+
+.boxes3 {
+    color:#00FFAB;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:7vmin;
+}
+
+.mesg{
+    margin-top: 1rem;
+    background-color:#FF2E63;
+    color:rgb(0, 0, 0);
+    /* box-shadow: 0 0 10px rgba(255, 107, 53, 0.6);*/
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.6); 
+    padding:1rem;
+    font-family:orbitron,sans-serif;
+    font-size:1.25rem;
+    border-radius:1rem;
+    border:none;
+    font-weight: bold;
+}
+
+.rst{
+    margin-top: 1rem;
+    background-color:#00E5FF;
+    color:#0D1B2A;
+    /* box-shadow: 0 0 10px rgba(255, 107, 53, 0.6);*/
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.6); 
+    padding:1rem;
+    font-family:orbitron,sans-serif;
+    font-size:1.25rem;
+    border-radius:1rem;
+    border:none;
+    font-weight: bold;
+
+}
+
+.rst:hover{
+    cursor:pointer;
+    opacity: 70%;
+}
+
+.winner{
+    /* margin-top: 1rem; */
+    background-color:#00E5FF;
+    color:#0D1B2A;
+    /* box-shadow: 0 0 10px rgba(255, 107, 53, 0.6);*/
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.6); 
+    padding:1rem;
+    font-family:orbitron,sans-serif;
+    font-size:1.25rem;
+    border-radius:1rem;
+    border:none;
+    font-weight: bold;
+    display:inline;
+    font-size:5vmin;
+}
+
+.hidden{
+    display:none;
+}
+
+.menu{
+    /* display:none; */
+    height:55vh;
+    margin-top:3rem;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap:3rem;
+}
+
+.newgame{
+    background-color:#FF2E63;
+    color:white;
+    /* box-shadow: 0 0 10px rgba(255, 107, 53, 0.6);*/
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.6); 
+    padding:1rem;
+    font-family:orbitron,sans-serif;
+    font-size:1.25rem;
+    border-radius:1rem;
+    border:none;
+    font-weight: bold;
+    display:inline;
+    font-size:5vmin;
+}
+
+.newgame:hover{
+    cursor:pointer;
+    opacity: 70%;
+}
+
+.footer{
+    background-color: #0A0A0A;
+    color:#00E5FF;
+    font-size:0.9rem;
+    padding:0.3rem;
+    margin-top:2rem;
+    font-family:poppins,sans-serif;
+}
